@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.npz
+*.npy
+outputs/
+*.pdf
+*.png
+*.vts
+
